@@ -14,6 +14,8 @@ El conocimiento de este sistema lo he sacado de fuentes estáticas, es decir de 
 | F6 | [Universidad de Arizona, LPL](https://lpl.arizona.edu/outreach/meteorites/meteorite-physical-characteristics) | interior, cristales, capas y colores |
 | F7 | [Servicio Geológico de Utah](https://geology.utah.gov/popular/rocks-minerals/meteorite-or-meteorwrong) | densidad por tipo de meteorito |
 | F8 | [Geology.com](https://geology.com/meteorites/meteorite-identification.shtml) | hierro en las acondritas |
+| F9 | [Sky & Telescope](https://skyandtelescope.org/sky-and-telescope-magazine/surface-characteristics-of-iron-meteorites/) | corteza y regmagliptos en los metálicos |
+| F10 | [Universidad de Washington en San Luis, corteza](https://sites.wustl.edu/meteoritesite/items/meteorite-fusion-crust-5) | los metálicos tienen pátina y no corteza |
 
 ## Criterios
 
@@ -50,6 +52,7 @@ El conocimiento de este sistema lo he sacado de fuentes estáticas, es decir de 
 - **Imán.** Todas lo dan como señal a favor pero hay meteoritos que no lo atraen, por lo tanto que no lo atraiga no puede descartar nada por sí solo.
 - **Burbujas.** Casi todas dicen que un meteorito no tiene pero según F5 algunos pétreos tienen unas pocas y muy pequeñas, entonces lo que cuenta es que tenga muchas.
 - **Raya.** Un meteorito muy alterado puede dejar raya según F2, así que la regla de la raya no puede tener certeza 1.
+- **Regmagliptos.** F5 dice que sin corteza no hay regmagliptos, pero según F9 los metálicos pierden pronto la corteza y siguen teniéndolos. Lo descubrí al validar y por eso añadí R37 y R38.
 
 ## Limitaciones
 
